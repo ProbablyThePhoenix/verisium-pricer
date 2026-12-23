@@ -1,0 +1,47 @@
+# Verisium Pricer
+
+Price overlay for **Path of Exile 2**: shows the prices of the rewards in the "Runeshape Combinations"
+window and similar menus (Runes, Gems) right next to the text, and checks single items with **Ctrl+F**.
+Runs on Windows and Linux.
+
+![Preview](images/preview.png)
+
+## Download
+
+Get the latest version from **[Releases](../../releases/latest)**.
+
+- **Windows:** run `Verisium-Pricer-Setup.exe`. Only the text recognition (Tesseract), which the setup can
+  install for you, needs admin rights. The program is not signed, so Windows SmartScreen may show a warning.
+- **Linux:** make `Verisium-Pricer-x86_64.AppImage` executable and start it; text recognition is included.
+  You also need `spectacle` or `grim`, and your user must be in the `input` group for the menu hotkey.
+  There is also a `.tar.gz` that uses the Tesseract of your system.
+
+The `Verisium-Remnant-Pricer-*` files are the same, under the old name for updates from older versions.
+
+## Usage
+
+- **Alt+Q** over the open menu shows the prices. They can also appear automatically.
+- **Ctrl+G** with the currency stash tab open shows the value of each stack and the total. Uncertain counts are marked with "?".
+- In the **Ritual** window, omens and other items with a poe.ninja price get a price tag. Check gear with Ctrl+F.
+- **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
+  filters you can switch on and off, min/max values and the cheapest listings from the trade site.
+  Relics and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
+- **Ctrl+click** on a price tag opens the search on the trade site.
+- Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
+
+![Item search](images/item-search.png)
+
+![Settings](images/settings.png)
+
+## How it works
+
+For menus the tool takes a screenshot and reads the text; in the stash and Ritual windows it compares the item icons. For a single item it copies the item in the game
+when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. It does not read game memory or change game files.
+Prices come from [poe.ninja](https://poe.ninja) and the official trade site.
+
+At every start it asks GitHub for a new version (can be turned off). Nothing is installed on its own.
+
+---
+
+Fan project, not affiliated with Grinding Gear Games.
+Licenses of the included fonts and libraries come with the download.
