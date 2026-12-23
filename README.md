@@ -20,11 +20,13 @@ Get the latest version from **[Releases](../../releases/latest)**.
 
 - **Alt+Q** over the open menu shows the prices. They can also appear automatically.
 - **Ctrl+G** with a stash tab open shows the value of each stack and the total. It works in the currency tab and in other tabs
-  with items that have a poe.ninja price (Essence, Runes, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
+  with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
 - In the **Ritual** window, omens and other items with a poe.ninja price get a price tag. Check gear with Ctrl+F.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
   Waystones are searched by their percentages and number of modifiers. Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
+  Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
+- **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
 - **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
 
