@@ -16,8 +16,6 @@ Get the latest version from **[Releases](../../releases/latest)**.
   You also need `spectacle` or `grim`, and your user must be in the `input` group for the menu hotkey.
   There is also a `.tar.gz` that uses the Tesseract of your system.
 
-The `Verisium-Remnant-Pricer-*` files are the same, under the old name for updates from older versions.
-
 ## Usage
 
 - **Alt+Q** over the open menu shows the prices. They can also appear automatically.
