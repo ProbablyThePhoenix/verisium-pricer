@@ -31,6 +31,11 @@ Get the latest version from **[Releases](../../releases/latest)**.
 
 ![Settings](images/settings.png)
 
+## Languages
+
+Interface and game client: English, German, French, Spanish, Portuguese (Brazil) and Russian.
+Set the language of your game in **Settings → General → Game language**.
+
 ## How it works
 
 For menus the tool takes a screenshot and reads the text; in the stash and Ritual windows it compares the item icons. For a single item it copies the item in the game
