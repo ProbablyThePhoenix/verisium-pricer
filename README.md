@@ -19,11 +19,12 @@ Get the latest version from **[Releases](../../releases/latest)**.
 ## Usage
 
 - **Alt+Q** over the open menu shows the prices. They can also appear automatically.
-- **Ctrl+G** with the currency stash tab open shows the value of each stack and the total. Uncertain counts are marked with "?".
+- **Ctrl+G** with a stash tab open shows the value of each stack and the total. It works in the currency tab and in other tabs
+  with items that have a poe.ninja price (Essence, Runes, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
 - In the **Ritual** window, omens and other items with a poe.ninja price get a price tag. Check gear with Ctrl+F.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
-  Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
+  Waystones are searched by their percentages and number of modifiers. Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
 - **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
 
@@ -42,7 +43,8 @@ For menus the tool takes a screenshot and reads the text; in the stash and Ritua
 when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. It does not read game memory or change game files.
 Prices come from [poe.ninja](https://poe.ninja) and the official trade site.
 
-At every start it asks GitHub for a new version (can be turned off). Nothing is installed on its own.
+At every start it asks GitHub for a new version (can be turned off). If there is one, a window asks whether to install it.
+Nothing is installed on its own.
 
 ---
 
