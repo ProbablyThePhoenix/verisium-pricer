@@ -25,7 +25,7 @@ The `Verisium-Remnant-Pricer-*` files are the same, under the old name for updat
 - In the **Ritual** window, omens and other items with a poe.ninja price get a price tag. Check gear with Ctrl+F.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
-  Relics and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
+  Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
 - **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
 
