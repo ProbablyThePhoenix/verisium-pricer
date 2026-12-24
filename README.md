@@ -76,7 +76,7 @@ unpack the archive and run `start.sh`.
 
 ## Usage
 
-- **Alt+Q** over the open menu shows the prices. They can also appear automatically.
+- **Alt+Q** over the open menu shows the prices. By default they also appear automatically.
 - **Ctrl+G** with a stash tab open shows the value of each stack and the total. It works in the currency tab and in other tabs
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
 - In the **Ritual** window, omens and other items with a poe.ninja price get a price tag. Check gear with Ctrl+F.
@@ -84,11 +84,14 @@ unpack the archive and run `start.sh`.
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
   Waystones are searched by their percentages and number of modifiers. Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
+  It also shows the tier and roll of each modifier, the DPS of weapons, and open prefixes and suffixes.
   For an unidentified unique it first asks which one it is, with pictures.
 - **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
+  You can also put up to 8 chat commands or messages of your own on keys.
 - **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
+  You can export them to a file and import them again.
 
 ![Item search](images/item-search.png)
 
@@ -102,7 +105,7 @@ Set the language of your game in **Settings → General → Game language**.
 ## How it works
 
 For menus the tool takes a screenshot and reads the text; in the stash and Ritual windows it compares the item icons. For a single item it copies the item in the game
-when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. F5 types one chat command per key press. It does not read game memory or change game files.
+when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. F5 and your own chat keys type one chat line per key press. It does not read game memory or change game files.
 Prices come from [poe.ninja](https://poe.ninja) and the official trade site, pictures of uniques from the game's image server.
 
 At every start it asks GitHub for a new version (can be turned off). If there is one, a window asks whether to install it.
