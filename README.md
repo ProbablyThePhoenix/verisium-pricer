@@ -26,7 +26,9 @@ Get the latest version from **[Releases](../../releases/latest)**.
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
   Waystones are searched by their percentages and number of modifiers. Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
+  For an unidentified unique it first asks which one it is, with pictures.
 - **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
+- **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
 - **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
 
@@ -42,8 +44,8 @@ Set the language of your game in **Settings → General → Game language**.
 ## How it works
 
 For menus the tool takes a screenshot and reads the text; in the stash and Ritual windows it compares the item icons. For a single item it copies the item in the game
-when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. It does not read game memory or change game files.
-Prices come from [poe.ninja](https://poe.ninja) and the official trade site.
+when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. F5 types one chat command per key press. It does not read game memory or change game files.
+Prices come from [poe.ninja](https://poe.ninja) and the official trade site, pictures of uniques from the game's image server.
 
 At every start it asks GitHub for a new version (can be turned off). If there is one, a window asks whether to install it.
 Nothing is installed on its own.
