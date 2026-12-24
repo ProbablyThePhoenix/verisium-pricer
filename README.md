@@ -4,7 +4,7 @@ Price overlay for **Path of Exile 2**: shows the prices of the rewards in the "R
 window and similar menus (Runes, Gems) right next to the text, and checks single items with **Ctrl+F**.
 Runs on Windows and Linux.
 
-![Preview](images/preview.png)
+![Preview](images/preview-0.2.17.png)
 
 ## Download
 
@@ -96,15 +96,15 @@ unpack the archive and run `start.sh`.
 
 **Item search (Ctrl+F)**
 
-![Item search](images/item-search.png)
+![Item search](images/item-search-0.2.19.png)
 
 **Stash value (Ctrl+G)**
 
-![Stash value](images/stash.jpg)
+![Stash value](images/stash-0.2.17.jpg)
 
 **Settings**
 
-![Settings](images/settings.png)
+![Settings](images/settings-0.2.17.png)
 
 ## Languages
 
