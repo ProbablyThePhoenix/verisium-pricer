@@ -12,9 +12,67 @@ Get the latest version from **[Releases](../../releases/latest)**.
 
 - **Windows:** run `Verisium-Pricer-Setup.exe`. Only the text recognition (Tesseract), which the setup can
   install for you, needs admin rights. The program is not signed, so Windows SmartScreen may show a warning.
-- **Linux:** make `Verisium-Pricer-x86_64.AppImage` executable and start it; text recognition is included.
-  You also need `spectacle` or `grim`, and your user must be in the `input` group for the menu hotkey.
-  There is also a `.tar.gz` that uses the Tesseract of your system.
+- **Linux:** get `Verisium-Pricer-x86_64.AppImage` and follow the steps below.
+
+## Install on Linux
+
+You need a 64-bit system from 2023 or newer, for example Ubuntu 24.04, Debian 12, Fedora, Arch or CachyOS.
+Tested on CachyOS with KDE Plasma (Wayland); other systems should work but are less tested.
+
+**1. Download it and make it executable**
+
+```bash
+mkdir -p ~/Applications && cd ~/Applications
+wget https://github.com/ProbablyThePhoenix/verisium-pricer/releases/latest/download/Verisium-Pricer-x86_64.AppImage
+chmod +x Verisium-Pricer-x86_64.AppImage
+```
+
+Or download it in the browser, then right-click the file → Properties → allow it to run as a program.
+Keep it in a folder in your home directory so that updates can replace it.
+
+**2. Check that you have a screenshot tool**
+
+| Desktop | Tool |
+| --- | --- |
+| KDE Plasma | `spectacle` (usually already installed) |
+| Hyprland, Sway and similar | `grim` |
+| Any desktop on X11 | `import` from ImageMagick |
+
+GNOME on Wayland does not work with these tools, so prices in menus and stash tabs may not show there.
+The text recognition is already included.
+
+**3. Start it**
+
+Double-click the file, or run:
+
+```bash
+~/Applications/Verisium-Pricer-x86_64.AppImage
+```
+
+An icon appears in the system tray. For an entry in your start menu, right-click it →
+**Settings → General → Start menu entry**.
+
+**4. Optional: allow the Alt+Q key**
+
+Only the key that shows the menu prices needs this. The automatic display and the other keys work without it.
+
+```bash
+sudo usermod -aG input $USER
+```
+
+Then log out and back in, or restart. Note that every program you run can then read your keyboard and mouse directly.
+
+**If something does not work**
+
+- *Nothing happens on start:* run it in a terminal to see the message. If it mentions FUSE, install the `fuse3` package
+  or start it with `--appimage-extract-and-run` at the end.
+- *Alt+Q does nothing:* run `groups` in a terminal; `input` must be in the list. If not, repeat step 4.
+- *No tray icon:* open the settings with `~/Applications/Verisium-Pricer-x86_64.AppImage --settings`.
+- *Remove it:* turn off the start menu entry, then delete the AppImage, `~/.config/verisium-pricer` (settings)
+  and `~/.cache/poe2-remnant-pricer` (prices).
+
+There is also `Verisium-Pricer-Linux.tar.gz` without the text recognition: install `tesseract` from your system,
+unpack the archive and run `start.sh`.
 
 ## Usage
 
