@@ -93,7 +93,15 @@ unpack the archive and run `start.sh`.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
   You can export them to a file and import them again.
 
+**Item search (Ctrl+F)**
+
 ![Item search](images/item-search.png)
+
+**Stash value (Ctrl+G)**
+
+![Stash value](images/stash.jpg)
+
+**Settings**
 
 ![Settings](images/settings.png)
 
