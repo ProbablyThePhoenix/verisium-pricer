@@ -84,7 +84,8 @@ unpack the archive and run `start.sh`.
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
   Waystones are searched by their percentages and number of modifiers. Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
-  It also shows the tier and roll of each modifier, the DPS of weapons, and open prefixes and suffixes.
+  It also shows the tier of each modifier, the DPS of weapons, and open prefixes and suffixes.
+  A bar shows the lowest and highest possible roll: drag it to change the minimum of the search.
   For an unidentified unique it first asks which one it is, with pictures.
 - **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
