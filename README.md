@@ -87,7 +87,7 @@ unpack the archive and run `start.sh`.
   This works with the English game client only.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
-  The price follows the cheapest sellers, and each seller counts only once. Below it you see the cheapest price and the median.
+  The price follows the cheapest sellers, and each seller counts only once. Below it you see the number of listings.
   Esc or a click next to the window closes it. No other program may use the same key.
   - **Magic and rare items** are compared only with items of the same rarity. Open prefixes and suffixes are part of the search.
     Magic items are also compared only with the same base.
