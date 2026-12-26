@@ -87,11 +87,19 @@ unpack the archive and run `start.sh`.
   This works with the English game client only.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
-  Quality above 20% is part of the search on Exceptional items. Waystones are searched by their percentages and number of modifiers. Relics, Baryas and unidentified items work too. Esc or a click next to it closes it. No other program may use the same key.
+  The price follows the cheapest sellers, and each seller counts only once. Below it you see the cheapest price and the median.
+  Esc or a click next to the window closes it. No other program may use the same key.
+  - **Magic and rare items** are compared only with items of the same rarity. Open prefixes and suffixes are part of the search.
+    Magic items are also compared only with the same base.
+  - **Weapons** are searched by their damage modifiers. If a rare weapon finds too few listings, turn on "Damage per Second"
+    and turn off the damage modifiers.
+  - **Skill gems** are searched by level and gem sockets. For Companion and Spectre gems you get the price of the empty gem.
+  - **Waystones** are searched by their percentages and number of modifiers, **Exceptional items** by their quality above 20%.
+  - Relics, Baryas and unidentified items work too. For an unidentified unique it first asks which one it is, with pictures.
+
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
-  It also shows the tier of each modifier, the DPS of weapons, and open prefixes and suffixes.
+  The window also shows the tier of each modifier, the DPS of weapons, and open prefixes and suffixes.
   A bar shows the lowest and highest possible roll: drag it to change the minimum of the search.
-  For an unidentified unique it first asks which one it is, with pictures.
 - **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
   You can also put up to 8 chat commands or messages of your own on keys.
