@@ -84,10 +84,11 @@ unpack the archive and run `start.sh`.
 - In the **Ritual** window and in **War Spoils** chests, omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
   and show the guide price with "~", which does not look at the rolls. Check other gear with Ctrl+F.
 - In the **Well of Souls**, you see which modifiers the item can still get. After Reveal, each option shows its tier and range.
-  This works with the English game client only.
-- **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with the price,
-  filters you can switch on and off, min/max values and the cheapest listings from the trade site.
-  The price follows the cheapest sellers, and each seller counts only once. Below it you see the number of listings.
+  With other game languages, the names of the modifiers come from the trade site.
+- **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with
+  filters you can switch on and off and min/max values. Click **Search** (or press Enter) to get the price and the
+  cheapest listings from the trade site.
+  The price follows the cheapest sellers, and each seller counts only once. It is shown in the currency of the listing. Below it you see the number of listings.
   Esc or a click next to the window closes it. No other program may use the same key.
   - The minimum is up to 10% below your item's value, but never below the lowest roll of the tier.
     You can change this under Settings → "Item search range".
@@ -106,6 +107,8 @@ unpack the archive and run `start.sh`.
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
   The window also shows the tier of each modifier, the DPS of weapons, and open prefixes and suffixes.
   A bar shows the lowest and highest possible roll: drag it to change the minimum of the search.
+  With fewer than 5 listings, **Loosen search** lowers the minimums, then drops the least important stats one by one.
+  Stats you switch on or off are remembered for the same kind of item. **Reset remembered choices** undoes it.
 - **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
   You can also put up to 8 chat commands or messages of your own on keys.
