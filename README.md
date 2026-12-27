@@ -117,7 +117,7 @@ unpack the archive and run `start.sh`.
 
 **Item search (Ctrl+F)**
 
-![Item search](images/item-search-0.2.19.png)
+![Item search](images/item-search-0.2.25.png)
 
 **Stash value (Ctrl+G)**
 
