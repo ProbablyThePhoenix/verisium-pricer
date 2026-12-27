@@ -10,8 +10,7 @@ Runs on Windows and Linux.
 
 Get the latest version from **[Releases](../../releases/latest)**.
 
-- **Windows:** run `Verisium-Pricer-Setup.exe`. Only the text recognition (Tesseract), which the setup can
-  install for you, needs admin rights. The program is not signed, so Windows SmartScreen may show a warning.
+- **Windows:** run `Verisium-Pricer-Setup.exe`. Everything is included and no admin rights are needed. The program is not signed, so Windows SmartScreen may show a warning.
 - **Linux:** get `Verisium-Pricer-x86_64.AppImage` and follow the steps below.
 
 ## Install on Linux
