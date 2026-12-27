@@ -81,7 +81,7 @@ unpack the archive and run `start.sh`.
   a price marked with ↻ is up to 7 days old and is being refreshed.
 - **Ctrl+G** with a stash tab open shows the value of each stack and the total. It works in the currency tab and in other tabs
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
-- In the **Ritual** window, omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
+- In the **Ritual** window and in **War Spoils** chests, omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
   and show the guide price with "~", which does not look at the rolls. Check other gear with Ctrl+F.
 - In the **Well of Souls**, you see which modifiers the item can still get. After Reveal, each option shows its tier and range.
   This works with the English game client only.
@@ -89,12 +89,18 @@ unpack the archive and run `start.sh`.
   filters you can switch on and off, min/max values and the cheapest listings from the trade site.
   The price follows the cheapest sellers, and each seller counts only once. Below it you see the number of listings.
   Esc or a click next to the window closes it. No other program may use the same key.
-  - **Magic and rare items** are compared only with items of the same rarity. Open prefixes and suffixes are part of the search.
-    Magic items are also compared only with the same base.
-  - **Weapons** are searched by their damage modifiers. If a rare weapon finds too few listings, turn on "Damage per Second"
-    and turn off the damage modifiers.
-  - **Skill gems** are searched by level and gem sockets. For Companion and Spectre gems you get the price of the empty gem.
-  - **Waystones** are searched by their percentages and number of modifiers, **Exceptional items** by their quality above 20%.
+  - The minimum is up to 10% below your item's value, but never below the lowest roll of the tier.
+    You can change this under Settings → "Item search range".
+  - **Magic and rare items** are compared only with items of the same rarity. Defences, total resistances, total life,
+    movement speed and modifiers of tier 1 and 2 are on from the start. Turn on others that matter for the price.
+  - **Weapons** are searched by their damage per second.
+  - **Uniques** are searched by their defences and damage. Their other modifiers are on only if few values can vary.
+  - Items worth crafting have a switch: **To wear** compares the values, **As a crafting base** compares the item type,
+    item level, open modifiers and the best modifiers.
+  - **Skill gems:** gem sockets count from 3, the level from 19 and the quality from 16%.
+    For Companion and Spectre gems you get the price of the empty gem.
+  - **Waystones:** the number of modifiers counts from 8. You can turn on the percentages.
+    **Exceptional items** are searched by their quality above 20%.
   - Relics, Baryas and unidentified items work too. For an unidentified unique it first asks which one it is, with pictures.
 
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
