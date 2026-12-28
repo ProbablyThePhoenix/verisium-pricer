@@ -78,9 +78,9 @@ unpack the archive and run `start.sh`.
 - **Alt+Q** over the open menu shows the prices. By default they also appear automatically.
   poe.ninja has no prices for skill gems, so they show "? (Trade)" unless a price from the last 7 days is known. **Ctrl+click** on it opens the search
   on the trade site. Settings → Prices → "Also gems in menus" looks them up automatically, but uses up the search limit quickly.
-- **Ctrl+G** with a stash tab open shows the value of each stack and the total. It works in the currency tab and in other tabs
+- **Ctrl+G** with a stash tab open shows the value of each stack and the total. Stash tabs are never read automatically. It works in the currency tab and in other tabs
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
-- In the **Ritual** window and in **War Spoils** chests, omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
+- In the **Ritual** window and in **War Spoils** chests (12 × 12 and 8 × 5 slots), omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
   and show the guide price with "~", which does not look at the rolls. Check other gear with Ctrl+F.
 - In the **Well of Souls**, you see which modifiers the item can still get. After Reveal, each option shows its tier and range.
   With other game languages, the names of the modifiers come from the trade site.
@@ -103,6 +103,7 @@ unpack the archive and run `start.sh`.
   - Relics, Baryas and unidentified items work too. For an unidentified unique it first asks which one it is, with pictures.
 
   Uniques and tablets also show the poe.ninja guide price, which does not look at the rolls.
+  Modifiers the trade site does not know are listed in grey and are not part of the search.
   The window also shows the tier of each modifier, the DPS of weapons, and open prefixes and suffixes.
   A bar shows the lowest and highest possible roll: drag it to change the minimum of the search.
   With fewer than 5 listings, **Loosen search** lowers the minimums, then drops the least important stats one by one.
@@ -114,7 +115,7 @@ unpack the archive and run `start.sh`.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
   You can export them to a file and import them again.
 - **If something is not recognised:** Settings → Advanced has a debug display with scan times, CPU load, used trade searches,
-  a log file and saved scan images. The images stay on your PC, but your chat may be visible in them.
+  a log file and saved scan images. The box in the corner can be hidden on its own. The images stay on your PC, but your chat may be visible in them.
 
 **Item search (Ctrl+F)**
 
