@@ -82,6 +82,7 @@ unpack the archive and run `start.sh`.
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
 - In the **Ritual** window and in **War Spoils** chests (12 × 12 and 8 × 5 slots), omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
   and show the guide price with "~", which does not look at the rolls. Check other gear with Ctrl+F.
+  This also works for greyed-out items and with the controller layout of the Ritual window.
 - In the **Well of Souls**, you see which modifiers the item can still get. After Reveal, each option shows its tier and range.
   With other game languages, the names of the modifiers come from the trade site.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with
@@ -90,10 +91,11 @@ unpack the archive and run `start.sh`.
   The price follows the cheapest sellers, and each seller counts only once. It is shown in the currency of the listing. Below it you see the number of listings.
   Esc or a click next to the window closes it. No other program may use the same key.
   - The minimum is exactly your item's value. To also allow lower ones, raise Settings → "Item search range".
-  - **Magic and rare items** are compared only with items of the same rarity. Defences, total resistances, total life,
-    movement speed, skill levels, Spirit and modifiers of tier 1 and 2 are on from the start. Turn on others that matter for the price.
+  - **Magic and rare items** are compared only with items of the same rarity. All modifiers are on from the start: turn off the ones that do not matter.
+    Resistances to several elements are combined into one total. Turn the total off to choose them one by one.
   - **Weapons** are searched by their damage per second.
   - **Uniques** are searched by their defences and damage. Their other modifiers are on only if few values can vary.
+    Modifiers that are the same on every copy are not listed.
   - Items worth crafting have a switch: **To wear** compares the values, **As a crafting base** compares the item type,
     item level, open modifiers and the best modifiers.
   - **Skill gems:** gem sockets count from 3, the level from 19 and the quality from 16%.
@@ -107,13 +109,15 @@ unpack the archive and run `start.sh`.
   The window also shows the tier of each modifier, the DPS of weapons, and open prefixes and suffixes.
   A bar shows the lowest and highest possible roll: drag it to change the minimum of the search.
   With fewer than 5 listings, **Loosen search** lowers the minimums, then drops the least important stats one by one.
-  Stats you switch on or off are remembered for the same kind of item. **Reset remembered choices** undoes it.
 - **Ctrl+H** opens the calculator: convert currency, price of a stack, and craft or buy for essences and runes.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
   You can also put up to 8 chat commands or messages of your own on keys.
+- Prices in divine also show the amount in chaos.
 - **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
   You can export them to a file and import them again.
+- **Fullscreen on Windows:** use "Windowed Fullscreen" or a normal window. Real fullscreen cannot always be captured.
+  If the game runs as administrator, start Verisium Pricer as administrator too.
 - **If something is not recognised:** Settings → Advanced has a debug display with scan times, CPU load, used trade searches,
   a log file and saved scan images. The box in the corner can be hidden on its own. The images stay on your PC, but your chat may be visible in them.
 
