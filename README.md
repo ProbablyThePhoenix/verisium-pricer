@@ -76,8 +76,8 @@ unpack the archive and run `start.sh`.
 ## Usage
 
 - **Alt+Q** over the open menu shows the prices. By default they also appear automatically.
-  Skill rewards are looked up on the trade site one after another. You see the progress and how long the wait is;
-  a price marked with ↻ is up to 7 days old and is being refreshed.
+  poe.ninja has no prices for skill gems, so they show "? (Trade)" unless a price from the last 7 days is known. **Ctrl+click** on it opens the search
+  on the trade site. Settings → Prices → "Also gems in menus" looks them up automatically, but uses up the search limit quickly.
 - **Ctrl+G** with a stash tab open shows the value of each stack and the total. It works in the currency tab and in other tabs
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
 - In the **Ritual** window and in **War Spoils** chests, omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
@@ -89,10 +89,9 @@ unpack the archive and run `start.sh`.
   cheapest listings from the trade site.
   The price follows the cheapest sellers, and each seller counts only once. It is shown in the currency of the listing. Below it you see the number of listings.
   Esc or a click next to the window closes it. No other program may use the same key.
-  - The minimum is up to 10% below your item's value, but never below the lowest roll of the tier.
-    You can change this under Settings → "Item search range".
+  - The minimum is exactly your item's value. To also allow lower ones, raise Settings → "Item search range".
   - **Magic and rare items** are compared only with items of the same rarity. Defences, total resistances, total life,
-    movement speed and modifiers of tier 1 and 2 are on from the start. Turn on others that matter for the price.
+    movement speed, skill levels, Spirit and modifiers of tier 1 and 2 are on from the start. Turn on others that matter for the price.
   - **Weapons** are searched by their damage per second.
   - **Uniques** are searched by their defences and damage. Their other modifiers are on only if few values can vary.
   - Items worth crafting have a switch: **To wear** compares the values, **As a crafting base** compares the item type,
