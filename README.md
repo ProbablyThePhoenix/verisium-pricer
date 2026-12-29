@@ -76,8 +76,8 @@ unpack the archive and run `start.sh`.
 ## Usage
 
 - **Alt+Q** over the open menu shows the prices. By default they also appear automatically.
-  poe.ninja has no prices for skill gems, so they show "? (Trade)" unless a price from the last 7 days is known. **Ctrl+click** on it opens the search
-  on the trade site. Settings → Prices → "Also gems in menus" looks them up automatically, but uses up the search limit quickly.
+  poe.ninja has no prices for skill gems, so they show "? (Trade)" unless a price from the last 7 days is known.
+  Settings → Prices → "Also gems in menus" looks them up automatically, but uses up the search limit quickly.
 - **Ctrl+G** with a stash tab open shows the value of each stack and the total. Stash tabs are never read automatically. It works in the currency tab and in other tabs
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
 - In the **Ritual** window and in **War Spoils** chests (12 × 12 and 8 × 5 slots), omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
@@ -113,7 +113,6 @@ unpack the archive and run `start.sh`.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
   You can also put up to 8 chat commands or messages of your own on keys.
 - Prices in divine also show the amount in chaos.
-- **Ctrl+click** on a price tag opens the search on the trade site.
 - Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
   You can export them to a file and import them again.
 - **Fullscreen on Windows:** use "Windowed Fullscreen" or a normal window. Real fullscreen cannot always be captured.
