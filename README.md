@@ -83,6 +83,7 @@ unpack the archive and run `start.sh`.
 - In the **Ritual** window and in **War Spoils** chests (12 × 12 and 8 × 5 slots), omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
   and show the guide price with "~", which does not look at the rolls. Check other gear with Ctrl+F.
   This also works for greyed-out items and with the controller layout of the Ritual window.
+- In the **Buy or Sell** window of vendors like Elder Madox, the uniques on offer get a price tag.
 - In the **Well of Souls**, you see which modifiers the item can still get. After Reveal, each option shows its tier and range.
   With other game languages, the names of the modifiers come from the trade site.
 - **Ctrl+F** over currency shows its poe.ninja price. Over any other item it opens a search window with
@@ -92,7 +93,7 @@ unpack the archive and run `start.sh`.
   Esc or a click next to the window closes it. No other program may use the same key.
   - The minimum is exactly your item's value. To also allow lower ones, raise Settings → "Item search range".
   - **Magic and rare items** are compared only with items of the same rarity. All modifiers are on from the start: turn off the ones that do not matter.
-    Resistances to several elements are combined into one total. Turn the total off to choose them one by one.
+    Resistances to several elements are combined into one total. A resistance from the base of the item, like cold on a Sapphire Ring, counts as total too. Turn the total off to choose them one by one.
   - **Weapons** are searched by their damage per second.
   - **Uniques** are searched by their defences and damage. Their other modifiers are on only if few values can vary.
     Modifiers that are the same on every copy are not listed.
