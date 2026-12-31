@@ -95,8 +95,8 @@ unpack the archive and run `start.sh`.
   - **Magic and rare items** are compared only with items of the same rarity. All modifiers are on from the start: turn off the ones that do not matter.
     Resistances to several elements are combined into one total. A resistance from the base of the item, like cold on a Sapphire Ring, counts as total too. Turn the total off to choose them one by one.
   - **Weapons** are searched by their damage per second.
-  - **Uniques** are searched by their defences and damage. Their other modifiers are on only if few values can vary.
-    Modifiers that are the same on every copy are not listed.
+  - **Uniques** are searched by every modifier whose value can vary. Modifiers that are the same on every copy are not listed.
+  - Armour, evasion and energy shield of the item are listed too, but off from the start: they follow from the modifiers.
   - Items worth crafting have a switch: **To wear** compares the values, **As a crafting base** compares the item type,
     item level, open modifiers and the best modifiers.
   - **Skill gems:** gem sockets count from 3, the level from 19 and the quality from 16%.
