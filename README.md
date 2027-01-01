@@ -80,6 +80,7 @@ unpack the archive and run `start.sh`.
   Settings → Prices → "Also gems in menus" looks them up automatically, but uses up the search limit quickly.
 - **Ctrl+G** with a stash tab open shows the value of each stack and the total. Stash tabs are never read automatically. It works in the currency tab and in other tabs
   with items that have a poe.ninja price (Essence, Runes, uncut Gems, Delirium, Abyss, Expedition …). Uncertain counts are marked with "?".
+- In the **Currency Exchange** every entry of the selection window shows what one piece is worth, without clicking through them: above 1 div in div, around 1 div in chaos, below that in exalted
 - In the **Ritual** window and in **War Spoils** chests (12 × 12 and 8 × 5 slots), omens and other items with a poe.ninja price get a price tag. Uniques are recognised by their picture
   and show the guide price with "~", which does not look at the rolls. Check other gear with Ctrl+F.
   This also works for greyed-out items and with the controller layout of the Ritual window.
@@ -140,7 +141,7 @@ Set the language of your game in **Settings → General → Game language**.
 
 ## How it works
 
-For menus and the Well of Souls the tool takes a screenshot and reads the text; in the stash and Ritual windows it compares the item icons. For a single item it copies the item in the game
+For menus, the Currency Exchange and the Well of Souls the tool takes a screenshot and reads the text; in the stash and Ritual windows it compares the item icons. For a single item it copies the item in the game
 when you press the key (Ctrl+Alt+C, or Ctrl+C) and reads the clipboard. F5 and your own chat keys type one chat line per key press. It does not read game memory or change game files.
 Prices come from [poe.ninja](https://poe.ninja) and the official trade site, pictures of uniques from the game's image server
 (about 8 MB, downloaded once).
