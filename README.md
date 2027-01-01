@@ -91,7 +91,7 @@ unpack the archive and run `start.sh`.
   cheapest listings from the trade site.
   The price follows the cheapest sellers, and each seller counts only once. It is shown in the currency of the listing. Below it you see the number of listings.
   Esc or a click next to the window closes it. No other program may use the same key.
-  - The minimum is exactly your item's value. To also allow lower ones, raise Settings → "Item search range".
+  - The minimum is exactly your item's value. To also allow lower ones, raise Settings → Prices → "Item search range".
   - **Magic and rare items** are compared only with items of the same rarity. All modifiers are on from the start: turn off the ones that do not matter.
     Resistances to several elements are combined into one total. A resistance from the base of the item, like cold on a Sapphire Ring, counts as total too. Turn the total off to choose them one by one.
   - **Weapons** are searched by their damage per second.
@@ -114,7 +114,7 @@ unpack the archive and run `start.sh`.
 - **F5** types `/hideout` into the chat and sends it. The key can be changed or turned off.
   You can also put up to 8 chat commands or messages of your own on keys.
 - Prices in divine also show the amount in chaos.
-- Right-click the tray icon → **Settings**: keys, colors, borders, position, sound, language …
+- Right-click the tray icon → **Settings**: keys, colors, borders, position, language …
   You can export them to a file and import them again.
 - **Fullscreen on Windows:** use "Windowed Fullscreen" or a normal window. Real fullscreen cannot always be captured.
   If the game runs as administrator, start Verisium Pricer as administrator too.
