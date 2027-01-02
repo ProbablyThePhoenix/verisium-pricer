@@ -94,7 +94,7 @@ unpack the archive and run `start.sh`.
   Esc or a click next to the window closes it. No other program may use the same key.
   - The minimum is exactly your item's value. To also allow lower ones, raise Settings → Prices → "Item search range".
   - **Magic and rare items** are compared only with items of the same rarity. All modifiers are on from the start: turn off the ones that do not matter.
-    Resistances to several elements are combined into one total. A resistance from the base of the item, like cold on a Sapphire Ring, counts as total too. Turn the total off to choose them one by one.
+    Fire, cold and lightning resistance are searched as one total, even if the item has only one of them. Turn the total off to choose them one by one.
   - **Weapons** are searched by their damage per second.
   - **Uniques** are searched by every modifier whose value can vary. Modifiers that are the same on every copy are not listed.
   - Armour, evasion and energy shield of the item are listed too, but off from the start: they follow from the modifiers.
